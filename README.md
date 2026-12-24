@@ -36,9 +36,9 @@
 
 <img src="https://github.com/Soumabha100.png?size=240" align="right" width="118" alt="Soumabha Majumder">
 
-I'm a **Backend Java & Spring Boot Engineer** and B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`). I focus on the part of software you don't see first: **REST APIs, authentication, database schemas, and clean layered architecture** — and build modern React frontends so I can deliver features end-to-end.
+I'm a **Backend Engineer (1+ years Java & Spring Boot)** and B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`). I focus on the part of software you don't see first: **REST APIs, authentication, database schemas, and clean layered architecture** — and build modern React frontends so I can deliver features end-to-end.
 
-**Hands-on experience:** **2.5+ years** building web applications · **1.5+ years** with React · **1+ year** building backend apps with Java & Spring Boot (NPTEL **90%**, IIT Kharagpur).
+**Core strengths:** Java & Spring Boot (**90% NPTEL, IIT Kharagpur**) · **Team Lead** at **SIH 2026** & **GES 2026 @ IIT Kharagpur** · Open to **Internships & Career Opportunities in 2027**.
 
 > **Build philosophy:** Solve a real problem. Keep boundaries clean. Ship honestly — separate what works end-to-end from what's still a prototype.
 
@@ -59,8 +59,8 @@ I'm a **Backend Java & Spring Boot Engineer** and B.Tech Computer Science underg
 
 ### `FOCUS.exe`
 
-- **Backend Java & Spring Boot** (1+ yr Java · NPTEL **90%**, IIT Kharagpur)
-- **Full-stack delivery** (2.5 yrs web apps · 1.5 yrs React & TypeScript)
+- **Backend Java & Spring Boot** (1+ yr exp · NPTEL **90%**, IIT Kharagpur)
+- **Full-stack delivery** with React, TypeScript & Tailwind CSS
 - **Authentication & data modeling** (JWT HttpOnly cookies, RBAC, PostgreSQL, Flyway)
 - **DSA in Java** — building daily fundamentals via LeetCode & `Java-DSA`
 - **Applied AI** — multi-LLM orchestration & RAG pipelines
@@ -253,9 +253,9 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <th align="left">Organization & Verified Highlight</th>
 </tr>
 <tr>
-<td><b>2.5+ yrs</b> · ongoing</td>
-<td>Web Application Development</td>
-<td><b>Independent &amp; Projects</b> — 2.5 yrs web apps · 1.5 yrs React · 1+ yr Java &amp; Spring Boot</td>
+<td><b>1+ yr</b> · ongoing</td>
+<td>Backend Engineer (Java &amp; Spring Boot)</td>
+<td><b>Independent &amp; Flagship Projects</b> — REST APIs, JWT auth, PostgreSQL, Flyway &amp; React</td>
 </tr>
 <tr>
 <td><b>Jul 2025</b> · 1 mo</td>
@@ -330,7 +330,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 
 ## ◈ 07 / LET'S CONNECT
 
-Building something with **Java, Spring Boot, React, or Applied AI**? I'm always open to collaborating, hackathons, and **backend / full-stack internship opportunities from 2027**.
+Building something with **Java, Spring Boot, React, or Applied AI**? I'm open to collaborating, hackathons, and **Internships & Career Opportunities in 2027**.
 
 <p>
   <a href="mailto:soumabhamajumder@gmail.com"><img src="https://img.shields.io/badge/soumabhamajumder%40gmail.com-121A2B?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email Soumabha"></a>
