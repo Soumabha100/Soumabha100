@@ -22,7 +22,7 @@ query profileStats($username: String!) {
   matchedUser(username: $username) {
     username
     profile { ranking }
-    problemsSolvedBeatsPercentage { difficulty percentage }
+    problemsSolvedBeatsStats { difficulty percentage }
     submitStatsGlobal {
       acSubmissionNum { difficulty count submissions }
       totalSubmissionNum { difficulty count submissions }
@@ -138,7 +138,7 @@ def fetch_live(username: str) -> dict:
     all_map = {s["difficulty"]: s for s in user["submitStatsGlobal"]["totalSubmissionNum"]}
     beats_map = {
         b["difficulty"]: b["percentage"]
-        for b in (user.get("problemsSolvedBeatsPercentage") or [])
+        for b in (user.get("problemsSolvedBeatsStats") or [])
         if b.get("percentage") is not None
     }
 
