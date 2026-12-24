@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Soumabha Majumder — Backend-focused full-stack developer in Kolkata building with Java, Spring Boot, React, TypeScript, and Applied AI">
+  <img src="./assets/hero-light.svg" width="100%" alt="Soumabha Majumder — Backend Java and Spring Boot Engineer, Full-Stack Developer in Kolkata">
 </picture>
 
 <br>
@@ -36,9 +36,9 @@
 
 <img src="https://github.com/Soumabha100.png?size=240" align="right" width="118" alt="Soumabha Majumder">
 
-I'm a B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`) who enjoys the part of software you don't see first: **REST APIs, authentication, database schemas, and clean service boundaries.** I build the frontend too, so I can take a feature end-to-end from PostgreSQL or MongoDB to React.
+I'm a **Backend Java & Spring Boot Engineer** and B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`). I focus on the part of software you don't see first: **REST APIs, authentication, database schemas, and clean layered architecture** — and build modern React frontends so I can deliver features end-to-end.
 
-Across my projects I work across **three backend ecosystems** (`Java + Spring Boot`, `Node.js + Express`, and `Python + FastAPI`) and ship modern **React / TypeScript** interfaces — alongside applied AI workflows like multi-LLM comparison and RAG document intelligence.
+**Hands-on experience:** **2.5+ years** building web applications · **1.5+ years** with React · **1+ year** building backend apps with Java & Spring Boot (NPTEL **90%**, IIT Kharagpur).
 
 > **Build philosophy:** Solve a real problem. Keep boundaries clean. Ship honestly — separate what works end-to-end from what's still a prototype.
 
@@ -59,8 +59,8 @@ Across my projects I work across **three backend ecosystems** (`Java + Spring Bo
 
 ### `FOCUS.exe`
 
-- **Backend engineering** with Java & Spring Boot (NPTEL **90%**, IIT Kharagpur)
-- **Full-stack delivery** with React 19, TypeScript & Tailwind CSS
+- **Backend Java & Spring Boot** (1+ yr Java · NPTEL **90%**, IIT Kharagpur)
+- **Full-stack delivery** (2.5 yrs web apps · 1.5 yrs React & TypeScript)
 - **Authentication & data modeling** (JWT HttpOnly cookies, RBAC, PostgreSQL, Flyway)
 - **DSA in Java** — building daily fundamentals via LeetCode & `Java-DSA`
 - **Applied AI** — multi-LLM orchestration & RAG pipelines
@@ -199,7 +199,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="Verified tech stack: Java, Spring Boot, Node.js, Express.js, REST APIs, JWT + RBAC, Python, FastAPI, React, TypeScript, JavaScript, Tailwind CSS, Vite, React Native, PostgreSQL, MongoDB, Firestore, Flyway, Gemini API, Multi-LLM, RAG, Embeddings, OpenCV, Git, GitHub, Docker, Postman, Maven, Cloudinary, Render, Vercel">
+  <img src="./assets/stack-light.svg" width="100%" alt="Verified tech stack: Java, Spring Boot, Node.js, Express, REST APIs, JWT + RBAC, Python, React, TypeScript, JavaScript, Tailwind CSS, Vite, React Native, PostgreSQL, MongoDB, Firestore, Flyway, Gemini API, Multi-LLM, RAG, Embeddings, OpenCV, Git, GitHub, Docker, Postman, Maven, Cloudinary, Vercel">
 </picture>
 </div>
 
@@ -209,28 +209,18 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 
 ## ◈ 04 / LEETCODE & DSA
 
-<!--
-  Live auto-updating card (zero manual edits required):
-  - Default below uses leetcard.jacoblin.cool (live instantly with 52-week heatmap).
-  - Once you push .github/workflows/leetcode.yml and let it run once, you can switch to
-    your self-hosted exact-palette SVG (includes acceptance ring, active days, streak,
-    Java count & DSA topic tags, auto-refreshed every ~15 min):
-      dark:  https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-dark.svg
-      light: https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-light.svg
--->
-
 <div align="center">
 <a href="https://leetcode.com/u/Soumabha100/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Soumabha100?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=16">
-  <img src="https://leetcard.jacoblin.cool/Soumabha100?theme=light&font=JetBrains+Mono&ext=heatmap&border=0&radius=16" width="76%" alt="Live LeetCode stats and 52-week heatmap for Soumabha100">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-dark.svg">
+  <img src="https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-light.svg" width="100%" alt="Live custom LeetCode stats card for Soumabha100 — acceptance ring, Easy/Medium/Hard progress, 28-day heatmap, DSA topic tags, and recent accepted submissions">
 </picture>
 </a>
 </div>
 
 <br>
 
-<sub><b>Live auto-update enabled</b> via LeetCode card &amp; <a href="./.github/workflows/leetcode.yml"><code>leetcode.yml</code></a> (15-min schedule). Primary language: <b>Java</b> · Level: <b>Foundation Building</b> alongside <a href="https://github.com/Soumabha100/Java-DSA"><code>Java-DSA</code></a>.</sub>
+<sub><b>Live auto-updating card</b> powered by <a href="./.github/workflows/leetcode.yml"><code>leetcode.yml</code></a> (15-min schedule via LeetCode GraphQL) — zero manual rebuilds. Primary language: <b>Java</b> · Level: <b>Foundation Building</b> alongside <a href="https://github.com/Soumabha100/Java-DSA"><code>Java-DSA</code></a>.</sub>
 
 <details>
 <summary><b>Verified DSA topic tags &amp; streak summary</b> (snapshot: Dec 24, 2026)</summary>
@@ -261,6 +251,11 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <th align="left">When</th>
 <th align="left">Role / Milestone</th>
 <th align="left">Organization & Verified Highlight</th>
+</tr>
+<tr>
+<td><b>2.5+ yrs</b> · ongoing</td>
+<td>Web Application Development</td>
+<td><b>Independent &amp; Projects</b> — 2.5 yrs web apps · 1.5 yrs React · 1+ yr Java &amp; Spring Boot</td>
 </tr>
 <tr>
 <td><b>Jul 2025</b> · 1 mo</td>
