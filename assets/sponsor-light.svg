@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-label="Support my work — Help me build One Go Bus and keep learning in the open. Covers hosting and tools, learning, and open source time. Sponsor on GitHub.">
+<style>
+.hb{transform-origin:center;transform-box:fill-box;animation:hb 2.2s ease-in-out infinite}
+@keyframes hb{0%,100%{transform:scale(1)}14%{transform:scale(1.16)}28%{transform:scale(1)}42%{transform:scale(1.10)}60%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.hb{animation:none!important}}
+</style>
+<rect width="880" height="200" rx="18" fill="#F8FAFC"/>
+<rect x="0.75" y="0.75" width="878.5" height="198.5" rx="17.25" fill="none" stroke="#D5DEEA" stroke-width="1"/>
+<text x="44" y="64" font-size="28" font-weight="800" fill="#0F172A" letter-spacing="-0.6">Support my work</text>
+<text x="44" y="95" font-size="15.5" fill="#52627A">Help me build One Go Bus and keep learning in the open.</text>
+<g transform="translate(612 46)">
+  <rect width="224" height="46" rx="12" fill="#FFFFFF" stroke="#BF3989" stroke-width="1.2"/>
+  <g class="hb" transform="translate(24 14)">
+    <path d="M9 16.2s-6.3-3.9-8-7.4C-.2 6.2 1.2 3 4.3 2.5c1.7-.3 3.4.5 4.7 2 1.3-1.5 3-2.3 4.7-2 3.1.5 4.5 3.7 3.3 6.3-1.7 3.5-8 7.4-8 7.4Z" fill="#BF3989"/>
+  </g>
+  <text x="53" y="28.5" font-size="14.5" font-weight="600" fill="#0F172A">Sponsor on GitHub</text>
+</g>
+<g transform="translate(44 128)">
+  <rect width="164" height="40" rx="10" fill="#FFFFFF" stroke="#D5DEEA"/>
+  <rect x="12" y="35" width="140" height="2" rx="1" fill="#3F7D1F"/>
+  <g transform="translate(14 11) scale(0.75)">
+    <rect x="3" y="4" width="18" height="6" rx="1.5" fill="none" stroke="#3F7D1F" stroke-width="1.9"/>
+    <rect x="3" y="14" width="18" height="6" rx="1.5" fill="none" stroke="#3F7D1F" stroke-width="1.9"/>
+    <circle cx="7" cy="7" r="1" fill="#3F7D1F"/>
+    <circle cx="7" cy="17" r="1" fill="#3F7D1F"/>
+  </g>
+  <text x="41" y="25" font-size="13.5" font-weight="500" fill="#0F172A">Hosting &amp; tools</text>
+</g>
+<g transform="translate(222 128)">
+  <rect width="128" height="40" rx="10" fill="#FFFFFF" stroke="#D5DEEA"/>
+  <rect x="12" y="35" width="104" height="2" rx="1" fill="#1D63D8"/>
+  <g transform="translate(14 11) scale(0.75)">
+    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22.5v-17Z" fill="none" stroke="#1D63D8" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2.5v-17Z" fill="none" stroke="#1D63D8" stroke-width="1.9" stroke-linejoin="round"/>
+  </g>
+  <text x="41" y="25" font-size="13.5" font-weight="500" fill="#0F172A">Learning</text>
+</g>
+<g transform="translate(364 128)">
+  <rect width="184" height="40" rx="10" fill="#FFFFFF" stroke="#D5DEEA"/>
+  <rect x="12" y="35" width="160" height="2" rx="1" fill="#B45309"/>
+  <g transform="translate(14 11) scale(0.75)">
+    <circle cx="12" cy="12" r="8.5" fill="none" stroke="#B45309" stroke-width="1.9"/>
+    <path d="M12 7.5V12l3 2.2" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="41" y="25" font-size="13.5" font-weight="500" fill="#0F172A">Open source time</text>
+</g>
+</svg>

@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/soumabha100/"><img src="https://img.shields.io/badge/LinkedIn-121A2B?style=for-the-badge&logo=linkedin&logoColor=4F9CF9" alt="LinkedIn"></a>
-  <a href="https://my-portfolio-bay-iota-54.vercel.app"><img src="https://img.shields.io/badge/Portfolio-121A2B?style=for-the-badge&logo=vercel&logoColor=E8EEF9" alt="Portfolio"></a>
+  <a href="https://github.com/sponsors/Soumabha100"><img src="https://img.shields.io/badge/Sponsor-121A2B?style=for-the-badge&logo=githubsponsors&logoColor=DB61A2" alt="Sponsor on GitHub"></a>
   <a href="mailto:soumabhamajumder@gmail.com"><img src="https://img.shields.io/badge/Email-121A2B?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email"></a>
   <a href="https://leetcode.com/u/Soumabha100/"><img src="https://img.shields.io/badge/LeetCode-121A2B?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode"></a>
   <a href="https://x.com/soumabha100"><img src="https://img.shields.io/badge/X-121A2B?style=for-the-badge&logo=x&logoColor=E8EEF9" alt="X"></a>
@@ -23,7 +23,8 @@
   <a href="#-04--leetcode--dsa"><b>LeetCode</b></a> ·
   <a href="#-05--experience-credentials--hackathons"><b>Credentials</b></a> ·
   <a href="#-06--contribution-trail"><b>Activity</b></a> ·
-  <a href="#-07--lets-connect"><b>Connect</b></a>
+  <a href="#-07--support-my-work"><b>Support</b></a> ·
+  <a href="#-08--lets-connect"><b>Connect</b></a>
 </p>
 
 <picture>
@@ -243,6 +244,19 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 
 ---
 
+## ◈ 07 / SUPPORT MY WORK
+
+<div align="center">
+<a href="https://github.com/sponsors/Soumabha100">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-dark.svg">
+  <img src="./assets/sponsor-light.svg" width="100%" alt="Support my work — Help me build One Go Bus and keep learning in the open. Hosting & tools, Learning, and Open source time. Sponsor on GitHub.">
+</picture>
+</a>
+</div>
+
+---
+
 <div align="center">
 
 <picture>
@@ -250,9 +264,9 @@ Full-stack social app with decoupled frontend/backend architecture, password has
   <img src="./assets/wave-light.gif" width="100%" alt="">
 </picture>
 
-## ◈ 07 / LET'S CONNECT
+## ◈ 08 / LET'S CONNECT
 
-Building something with **Java, Spring Boot, React, or Applied AI**? I'm open to collaborating, hackathons, and **Internships & Career Opportunities in 2027**.
+Building something with **Java, Spring Boot, React, or GenAI (learning Spring AI)**? I'm open to collaborating, hackathons, and **Internships & Career Opportunities in 2027**.
 
 <p>
   <a href="mailto:soumabhamajumder@gmail.com"><img src="https://img.shields.io/badge/soumabhamajumder%40gmail.com-121A2B?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email Soumabha"></a>
