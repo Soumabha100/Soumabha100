@@ -2,8 +2,8 @@ name: Live LeetCode card
 
 on:
   schedule:
-    # Runs every 15 minutes (GitHub Actions schedules run best-effort on free tier)
-    - cron: "*/15 * * * *"
+    # Refreshes daily at 02:00 UTC (matches README caption and avoids free-tier cron lag)
+    - cron: "0 2 * * *"
   workflow_dispatch:
   push:
     branches: [main]

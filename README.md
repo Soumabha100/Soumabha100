@@ -2,13 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Soumabha Majumder — Backend Java and Spring Boot Engineer, Full-Stack Developer in Kolkata">
+  <img src="./assets/hero-light.svg" width="100%" alt="Soumabha Majumder — Java and Spring Boot backend developer, full-stack, in Kolkata">
 </picture>
 
 <br>
 
 <p>
   <a href="https://www.linkedin.com/in/soumabha100/"><img src="https://img.shields.io/badge/LinkedIn-121A2B?style=for-the-badge&logo=linkedin&logoColor=4F9CF9" alt="LinkedIn"></a>
+  <a href="https://my-portfolio-bay-iota-54.vercel.app"><img src="https://img.shields.io/badge/Portfolio-121A2B?style=for-the-badge&logo=vercel&logoColor=E8EEF9" alt="Portfolio"></a>
   <a href="mailto:soumabhamajumder@gmail.com"><img src="https://img.shields.io/badge/Email-121A2B?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email"></a>
   <a href="https://leetcode.com/u/Soumabha100/"><img src="https://img.shields.io/badge/LeetCode-121A2B?style=for-the-badge&logo=leetcode&logoColor=F59E0B" alt="LeetCode"></a>
   <a href="https://x.com/soumabha100"><img src="https://img.shields.io/badge/X-121A2B?style=for-the-badge&logo=x&logoColor=E8EEF9" alt="X"></a>
@@ -21,7 +22,7 @@
   <a href="#-03--verified-toolbox"><b>Toolbox</b></a> ·
   <a href="#-04--leetcode--dsa"><b>LeetCode</b></a> ·
   <a href="#-05--experience-credentials--hackathons"><b>Credentials</b></a> ·
-  <a href="#-06--github-telemetry--contribution-trail"><b>Telemetry</b></a> ·
+  <a href="#-06--contribution-trail"><b>Activity</b></a> ·
   <a href="#-07--lets-connect"><b>Connect</b></a>
 </p>
 
@@ -36,58 +37,27 @@
 
 <img src="https://github.com/Soumabha100.png?size=240" align="right" width="118" alt="Soumabha Majumder">
 
-I'm a **Backend Engineer (1+ years Java & Spring Boot)** and B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`). I focus on the part of software you don't see first: **REST APIs, authentication, database schemas, and clean layered architecture** — and build modern React frontends so I can deliver features end-to-end.
+I'm a **Java & Spring Boot backend developer** and B.Tech Computer Science undergraduate at **Swami Vivekananda Institute of Science & Technology** (`2024 – 2028`). I focus on the part of software you don't see first: **REST APIs, authentication, database schemas, and clean layered architecture** — and build modern React frontends so I can deliver features end-to-end.
 
-**Core strengths:** Java & Spring Boot (**90% NPTEL, IIT Kharagpur**) · **Team Lead** at **SIH 2026** & **GES 2026 @ IIT Kharagpur** · Open to **Internships & Career Opportunities in 2027**.
+**Highlights:** **90% in NPTEL Java** (IIT Kharagpur) · Team Lead, **SIH 2026** · Open to **Internships & Career Opportunities in 2027**.
 
 > **Build philosophy:** Solve a real problem. Keep boundaries clean. Ship honestly — separate what works end-to-end from what's still a prototype.
 
 <br clear="right">
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.gif">
-  <img src="./assets/terminal-light.gif" width="96%" alt="Animated terminal snapshot of Soumabha Majumder's verified developer profile">
-</picture>
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### `FOCUS.exe`
-
-- **Backend Java & Spring Boot** (1+ yr exp · NPTEL **90%**, IIT Kharagpur)
-- **Full-stack delivery** with React, TypeScript & Tailwind CSS
-- **Authentication & data modeling** (JWT HttpOnly cookies, RBAC, PostgreSQL, Flyway)
-- **DSA in Java** — building daily fundamentals via LeetCode & `Java-DSA`
-- **Applied AI** — multi-LLM orchestration & RAG pipelines
-
-</td>
-<td width="50%" valign="top">
-
-### `NOW_BUILDING.log`
-
-- 🚌 **One Go Bus** — West Bengal bus booking platform with Spring Boot 4.1 + React 19
-- 🏛️ **Samvad Setu** — SIH 2026 civic innovation portal (*Team Lead, Team Phoenix*)
-- 🧠 **Second Brain** — RAG multi-document chat (*Primary Frontend Designer*)
-- 🧩 **LeetCode Streak** — consistent Java problem solving (`90.91%` acceptance)
-- ☁️ **Deepening next** — Redis, AWS fundamentals & Spring AI
-
-</td>
-</tr>
-</table>
+**Right now**
+- 🚌 Building **One Go Bus** with Spring Boot and React
+- ☕ Practising **DSA in Java** on LeetCode and in `Java-DSA`
+- ☁️ Learning next: **Redis, AWS fundamentals and Spring AI**
 
 ---
 
 ## ◈ 02 / FEATURED WORK
 
 ### 🚌 One Go Bus · *Flagship · Actively Developed*
-**AI-assisted bus search and seat booking platform for West Bengal.** Built with [tamalika2006](https://github.com/tamalika2006) as a Spring Boot 4.1 + React 19 monorepo with a Flyway-migrated PostgreSQL catalog of **15 operators · 360 stops · 236 routes · 698 route-stop records**.
+**Bus search and seat booking platform for West Bengal, with an AI assistant planned.** Built with [tamalika2006](https://github.com/tamalika2006) as a Spring Boot 4.1 + React 19 monorepo with a Flyway-migrated PostgreSQL catalog of **15 operators · 360 stops · 236 routes · 698 route-stop records**.
 
-`React 19` `TypeScript` `Tailwind CSS` `Java` `Spring Boot 4.1` `PostgreSQL` `Flyway` `JWT (HttpOnly)`
+`React 19` `TypeScript` `Tailwind CSS` `Java` `Spring Boot 4.1` `PostgreSQL` `Flyway` `JWT (HttpOnly)` `Docker` `GitHub Actions`
 
 **[Explore repository →](https://github.com/Soumabha100/Smart-Bus-App)**
 
@@ -114,7 +84,7 @@ flowchart LR
 | Search filters, deck seat picker & AI chat UI | 🚧 UI / in-memory prototype |
 | Redis seat locks, payments & Spring AI / pgvector | 🗺️ Planned |
 
-*My primary contribution focuses on frontend design & implementation, admin database management, route discovery, profile, booking, and ticket experiences.*
+*I work across the stack: frontend screens (route discovery, profile, booking, tickets), admin data management and parts of the Spring Boot API.*
 
 </details>
 
@@ -137,11 +107,11 @@ Civic innovation portal for **Govt. of Jharkhand (`PS ID26043`)** connecting cit
 <td width="50%" valign="top">
 
 ### 🎓 IntelliClass
-**SIH 2025 Rank #13 · Pitched at GES 2026 (IIT KGP)**
+**SIH 2025: #13 in college internal round · Pitched at GES 2026 (IIT KGP)**
 
 Multi-role smart classroom ecosystem for students, teachers, parents, and admins featuring QR-based attendance, analytics, and personalized learning paths (*Team Lead, NextGen Coders*).
 
-`React` `React Native` `Node.js` `Express` `MongoDB` `JWT` `Docker`
+`React` `React Native` `Node.js` `Express` `MongoDB` `JWT`
 
 **[Source](https://github.com/Soumabha100/Smart-Classroom)** · **[Presentation](https://lnkd.in/gnDKT4V4)**
 
@@ -203,7 +173,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 </picture>
 </div>
 
-<sub>Only technologies evidenced across my repositories, shipped projects, and verified certifications are listed as solid pills. Dashed pills represent what I am actively deepening next — never inflated as production mastery.</sub>
+<sub>Only technologies evidenced across my repositories, shipped projects, and verified certifications are listed here.</sub>
 
 ---
 
@@ -220,27 +190,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 
 <br>
 
-<sub><b>Live auto-updating card</b> powered by <a href="./.github/workflows/leetcode.yml"><code>leetcode.yml</code></a> (15-min schedule via LeetCode GraphQL) — zero manual rebuilds. Primary language: <b>Java</b> · Level: <b>Foundation Building</b> alongside <a href="https://github.com/Soumabha100/Java-DSA"><code>Java-DSA</code></a>.</sub>
-
-<details>
-<summary><b>Verified DSA topic tags &amp; streak summary</b> (snapshot: Dec 24, 2026)</summary>
-<br>
-
-| Metric | Value |
-|:--|:--|
-| **Profile** | [`leetcode.com/u/Soumabha100`](https://leetcode.com/u/Soumabha100/) |
-| **Acceptance Rate** | **90.91%** (`11` submissions · `10` accepted) |
-| **Streaks & Activity** | `4` active days · `2`-day all-time max streak *(active Dec 2026)* |
-| **Primary Language** | **Java** (`10 / 10` problems solved) |
-
-**Topic Tags:**
-- **Fundamental:** `Array ×9` · `Two Pointers ×3` · `Sorting ×2` · `Stack ×1`
-- **Intermediate:** `Hash Table ×2` · `Math ×2` · `Recursion ×1`
-- **Advanced:** `Dynamic Programming ×4` · `Divide & Conquer ×2` · `Monotonic Stack ×1`
-
-**Recent AC:** `Squares of a Sorted Array` · `Majority Element` · `Running Sum of 1d Array` · `Move Zeroes` · `Plus One` · `Fibonacci Number` · `Two Sum`
-
-</details>
+<sub>Refreshes daily from LeetCode. Practice code lives in <a href="https://github.com/Soumabha100/Java-DSA"><code>Java-DSA</code></a>.</sub>
 
 ---
 
@@ -251,11 +201,6 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <th align="left">When</th>
 <th align="left">Role / Milestone</th>
 <th align="left">Organization & Verified Highlight</th>
-</tr>
-<tr>
-<td><b>1+ yr</b> · ongoing</td>
-<td>Backend Engineer (Java &amp; Spring Boot)</td>
-<td><b>Independent &amp; Flagship Projects</b> — REST APIs, JWT auth, PostgreSQL, Flyway &amp; React</td>
 </tr>
 <tr>
 <td><b>Jul 2025</b> · 1 mo</td>
@@ -280,37 +225,14 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 ### Hackathons & Recognition
 - **Smart India Hackathon (SIH) 2026** — Cleared Internal Round (*Team Lead, Team Phoenix* · SVIST 241 · `PS ID26043`, Govt. of Jharkhand)
 - **GES 2026 @ IIT Kharagpur** — Pitched **IntelliClass** to investors (Jan 30 – Feb 1, 2026)
-- **Smart India Hackathon (SIH) 2025** — **Rank #13** Internal Hackathon (*Team Lead, NextGen Coders* · Selected for Online Round)
+- **Smart India Hackathon (SIH) 2025** — **#13** in the college internal hackathon (*Team Lead, NextGen Coders* · Selected for Online Round)
 - **IIITB COMET 2026** — Participant
 
 ---
 
-## ◈ 06 / GITHUB TELEMETRY & CONTRIBUTION TRAIL
+## ◈ 06 / CONTRIBUTION TRAIL
 
 <div align="center">
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Soumabha100&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=4F9CF9&text_color=E8EEF9&icon_color=6DB33F&rank_icon=github">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Soumabha100&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=1D63D8&text_color=0F172A&icon_color=3F7D1F&rank_icon=github" alt="Soumabha100 GitHub stats">
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Soumabha100&layout=compact&hide_border=true&bg_color=0B0F19&title_color=4F9CF9&text_color=E8EEF9">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soumabha100&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=1D63D8&text_color=0F172A" alt="Top languages for Soumabha100">
-  </picture>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Soumabha100&hide_border=true&background=0B0F19&ring=6DB33F&fire=F59E0B&currStreakNum=E8EEF9&sideNums=E8EEF9&currStreakLabel=4F9CF9&sideLabels=93A4C3&dates=667A9A">
-  <img width="62%" src="https://streak-stats.demolab.com?user=Soumabha100&hide_border=true&background=F8FAFC&ring=3F7D1F&fire=B45309&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=1D63D8&sideLabels=52627A&dates=64748B" alt="Soumabha100 GitHub streak stats">
-</picture>
-
-<br>
-
-<sub><b>Verified Snapshot (Dec 24, 2026):</b> 28 public repositories · 26 stars received · 294 contributions in the last year · Pull Shark ×2 · YOLO · Org: <a href="https://github.com/Team-Phoenix-100">Team-Phoenix-100</a></sub>
-
-<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Soumabha100/Soumabha100/output/snake-dark.svg">
@@ -339,6 +261,6 @@ Building something with **Java, Spring Boot, React, or Applied AI**? I'm open to
   <a href="https://github.com/Soumabha100?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-121A2B?style=for-the-badge&logo=github&logoColor=E8EEF9" alt="All Repositories"></a>
 </p>
 
-<sub>Engineered for both dark & light themes · Built with verified facts & zero broken widgets · Kolkata, India</sub>
+<sub>Kolkata, India</sub>
 
 </div>
