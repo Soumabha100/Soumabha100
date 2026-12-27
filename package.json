@@ -1,0 +1,11 @@
+{
+  "name": "soumabha100-profile-assets",
+  "private": true,
+  "description": "SVG card generator for Soumabha100 GitHub profile README",
+  "scripts": {
+    "build:cards": "node scripts/build-cards.js"
+  },
+  "dependencies": {
+    "simple-icons": "^16.42.0"
+  }
+}

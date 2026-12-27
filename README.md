@@ -19,7 +19,7 @@
 <p>
   <a href="#-01--about--snapshot"><b>About</b></a> ·
   <a href="#-02--featured-work"><b>Work</b></a> ·
-  <a href="#-03--verified-toolbox"><b>Toolbox</b></a> ·
+  <a href="#-03--toolbox"><b>Toolbox</b></a> ·
   <a href="#-04--leetcode--dsa"><b>LeetCode</b></a> ·
   <a href="#-05--experience-credentials--hackathons"><b>Credentials</b></a> ·
   <a href="#-06--contribution-trail"><b>Activity</b></a> ·
@@ -165,16 +165,14 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 
 ---
 
-## ◈ 03 / VERIFIED TOOLBOX
+## ◈ 03 / TOOLBOX
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="Verified tech stack: Java, Spring Boot, Node.js, Express, REST APIs, JWT + RBAC, Python, React, TypeScript, JavaScript, Tailwind CSS, Vite, React Native, PostgreSQL, MongoDB, Firestore, Flyway, Gemini API, Multi-LLM, RAG, Embeddings, OpenCV, Git, GitHub, Docker, Postman, Maven, Cloudinary, Vercel">
+  <img src="./assets/stack-light.svg" width="100%" alt="BACKEND: Java, Spring Boot, Node.js, Express, REST APIs, JWT, Python; FRONTEND: React, TypeScript, JavaScript, Tailwind CSS, Vite, React Native; DATA: PostgreSQL, MongoDB, Firestore, Flyway; AI: Gemini API, LLM APIs, Multi-LLM, Spring AI (learning), RAG (learning); TOOLS: Git, GitHub, Docker, Postman, Maven, Cloudinary, Vercel">
 </picture>
 </div>
-
-<sub>Only technologies evidenced across my repositories, shipped projects, and verified certifications are listed here.</sub>
 
 ---
 
@@ -215,7 +213,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 </tr>
 </table>
 
-### Verified Certifications
+### Certifications
 
 | Certification | Issuer | Issued | Highlight / Credential ID |
 |:--|:--|:--|:--|
@@ -250,7 +248,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <a href="https://github.com/sponsors/Soumabha100">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sponsor-dark.svg">
-  <img src="./assets/sponsor-light.svg" width="100%" alt="Support my work — Help me build One Go Bus and keep learning in the open. Hosting & tools, Learning, and Open source time. Sponsor on GitHub.">
+  <img src="./assets/sponsor-light.svg" width="100%" alt="Support my work on GitHub Sponsors: hosting and tools, learning, and open source.">
 </picture>
 </a>
 </div>
