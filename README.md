@@ -182,7 +182,7 @@ Full-stack social app with decoupled frontend/backend architecture, password has
 <a href="https://leetcode.com/u/Soumabha100/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-dark.svg">
-  <img src="https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-light.svg" width="100%" alt="Live custom LeetCode stats card for Soumabha100 — acceptance ring, Easy/Medium/Hard progress, 28-day heatmap, DSA topic tags, and recent accepted submissions">
+  <img src="https://raw.githubusercontent.com/Soumabha100/Soumabha100/leetcode-output/leetcode-light.svg" width="100%" alt="LeetCode progress: problems solved by difficulty, activity, top topics and recent solutions">
 </picture>
 </a>
 </div>
